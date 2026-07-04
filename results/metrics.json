@@ -1,0 +1,10 @@
+{
+  "status": "pending_full_dataset_training",
+  "note": "Run `python run_pipeline.py` after downloading the Kaggle dataset. See results/README.md.",
+  "expected_fields": {
+    "test_accuracy": null,
+    "test_macro_f1": null,
+    "frozen_backbone": null,
+    "finetune": null
+  }
+}

@@ -1,0 +1,38 @@
+# Dataset (download from Kaggle — do not commit)
+data/raw/
+
+# Smoke-test synthetic data
+data/raw/smoke_test/
+
+# Generated split lists (machine-specific paths)
+splits/*.txt
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle credentials
+.kaggle/
+
+# IDE
+.vscode/
+.idea/
