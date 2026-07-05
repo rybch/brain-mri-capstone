@@ -3,6 +3,7 @@ data/raw/
 
 # Smoke-test synthetic data
 data/raw/smoke_test/
+presentation/
 
 # Generated split lists (machine-specific paths)
 splits/*.txt

@@ -65,15 +65,15 @@ MRI image → ResNet-18 (ImageNet pretrained) → 4-class softmax
 
 ## Slide 6 — Results
 
-- **Test accuracy:** [fill after full training]
-- **Macro-F1:** [fill after full training]
+- **Test accuracy (fine-tune):** 97.78%
+- **Macro-F1 (fine-tune):** 0.977
 - Show **confusion matrix** (`results/confusion_matrix.png`)
 - Mention: glioma ↔ meningioma is the hardest pair
 
 | Model | Test accuracy | Macro-F1 |
 |-------|---------------|----------|
-| Frozen backbone | | |
-| Full fine-tune | | |
+| Frozen backbone | 83.17% | 0.826 |
+| Full fine-tune | **97.78%** | **0.977** |
 
 ---
 

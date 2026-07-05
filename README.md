@@ -101,8 +101,8 @@ After training on the **full Kaggle dataset**, record your test-set metrics here
 
 | Model | Test accuracy | Macro-F1 |
 |-------|---------------|----------|
-| Frozen backbone (A) | _run training_ | _run training_ |
-| Full fine-tune (B) | _run training_ | _run training_ |
+| Frozen backbone (A) | 83.17% | 0.826 |
+| Full fine-tune (B) | **97.78%** | **0.977** |
 
 Artifacts:
 

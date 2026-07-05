@@ -1,0 +1,29 @@
+Device: cpu
+Class counts: {'glioma': 1734, 'meningioma': 1625, 'pituitary': 1663, 'notumor': 1870}
+Total images: 6892
+Split sizes -> train: 4824, val: 1034, test: 1034
+
+=== Baseline A: frozen backbone, train head only ===
+Epoch 01/5 | train loss 1.2592 acc 0.4469 | val loss 1.0810 acc 0.6228
+Epoch 02/5 | train loss 0.9930 acc 0.6793 | val loss 0.8876 acc 0.7447
+Epoch 03/5 | train loss 0.8329 acc 0.7587 | val loss 0.7707 acc 0.7843
+Epoch 04/5 | train loss 0.7461 acc 0.7821 | val loss 0.6860 acc 0.8124
+Epoch 05/5 | train loss 0.6753 acc 0.8078 | val loss 0.6359 acc 0.8240
+Evaluating:   0%|          | 0/33 [00:00<?, ?it/s]Evaluating:   3%|▎         | 1/33 [00:00<00:31,  1.02it/s]Evaluating:   6%|▌         | 2/33 [00:01<00:30,  1.03it/s]Evaluating:   9%|▉         | 3/33 [00:02<00:28,  1.06it/s]Evaluating:  12%|█▏        | 4/33 [00:03<00:27,  1.05it/s]Evaluating:  15%|█▌        | 5/33 [00:04<00:26,  1.06it/s]Evaluating:  18%|█▊        | 6/33 [00:05<00:25,  1.04it/s]Evaluating:  21%|██        | 7/33 [00:06<00:24,  1.06it/s]Evaluating:  24%|██▍       | 8/33 [00:07<00:23,  1.06it/s]Evaluating:  27%|██▋       | 9/33 [00:08<00:22,  1.06it/s]Evaluating:  30%|███       | 10/33 [00:09<00:21,  1.06it/s]Evaluating:  33%|███▎      | 11/33 [00:10<00:20,  1.05it/s]Evaluating:  36%|███▋      | 12/33 [00:11<00:19,  1.06it/s]Evaluating:  39%|███▉      | 13/33 [00:12<00:18,  1.06it/s]Evaluating:  42%|████▏     | 14/33 [00:13<00:17,  1.08it/s]Evaluating:  45%|████▌     | 15/33 [00:14<00:16,  1.07it/s]Evaluating:  48%|████▊     | 16/33 [00:15<00:15,  1.08it/s]Evaluating:  52%|█████▏    | 17/33 [00:16<00:14,  1.08it/s]Evaluating:  55%|█████▍    | 18/33 [00:16<00:14,  1.06it/s]Evaluating:  58%|█████▊    | 19/33 [00:17<00:13,  1.08it/s]Evaluating:  61%|██████    | 20/33 [00:18<00:12,  1.07it/s]Evaluating:  64%|██████▎   | 21/33 [00:19<00:11,  1.08it/s]Evaluating:  67%|██████▋   | 22/33 [00:20<00:10,  1.07it/s]Evaluating:  70%|██████▉   | 23/33 [00:21<00:09,  1.08it/s]Evaluating:  73%|███████▎  | 24/33 [00:22<00:08,  1.05it/s]Evaluating:  76%|███████▌  | 25/33 [00:23<00:07,  1.04it/s]Evaluating:  79%|███████▉  | 26/33 [00:24<00:06,  1.05it/s]Evaluating:  82%|████████▏ | 27/33 [00:25<00:05,  1.05it/s]Evaluating:  85%|████████▍ | 28/33 [00:26<00:04,  1.07it/s]Evaluating:  88%|████████▊ | 29/33 [00:27<00:03,  1.06it/s]Evaluating:  91%|█████████ | 30/33 [00:28<00:02,  1.08it/s]Evaluating:  94%|█████████▍| 31/33 [00:29<00:01,  1.07it/s]Evaluating:  97%|█████████▋| 32/33 [00:30<00:00,  1.08it/s]Evaluating: 100%|██████████| 33/33 [00:30<00:00,  1.43it/s]                                                           Frozen baseline test accuracy: 0.8317, macro-F1: 0.8260
+
+=== Main model B: full fine-tune ===
+Epoch 01/12 | train loss 0.2851 acc 0.8966 | val loss 0.1703 acc 0.9381
+Epoch 02/12 | train loss 0.1017 acc 0.9658 | val loss 0.0930 acc 0.9691
+Epoch 03/12 | train loss 0.0706 acc 0.9757 | val loss 0.0928 acc 0.9700
+Epoch 04/12 | train loss 0.0482 acc 0.9842 | val loss 0.0761 acc 0.9807
+Epoch 05/12 | train loss 0.0409 acc 0.9882 | val loss 0.0948 acc 0.9700
+Epoch 06/12 | train loss 0.0293 acc 0.9900 | val loss 0.0877 acc 0.9758
+Epoch 07/12 | train loss 0.0199 acc 0.9942 | val loss 0.0615 acc 0.9826
+Epoch 08/12 | train loss 0.0186 acc 0.9942 | val loss 0.0953 acc 0.9758
+Epoch 09/12 | train loss 0.0313 acc 0.9898 | val loss 0.0819 acc 0.9729
+Epoch 10/12 | train loss 0.0207 acc 0.9938 | val loss 0.0787 acc 0.9797
+Early stopping at epoch 10
+Saved checkpoint: /Users/user/brain-mri-capstone/checkpoints/best_model.pt
+Evaluating:   0%|          | 0/33 [00:00<?, ?it/s]Evaluating:   3%|▎         | 1/33 [00:00<00:18,  1.75it/s]Evaluating:   6%|▌         | 2/33 [00:01<00:17,  1.75it/s]Evaluating:   9%|▉         | 3/33 [00:01<00:17,  1.69it/s]Evaluating:  12%|█▏        | 4/33 [00:02<00:16,  1.72it/s]Evaluating:  15%|█▌        | 5/33 [00:02<00:16,  1.71it/s]Evaluating:  18%|█▊        | 6/33 [00:03<00:15,  1.71it/s]Evaluating:  21%|██        | 7/33 [00:04<00:15,  1.73it/s]Evaluating:  24%|██▍       | 8/33 [00:04<00:14,  1.73it/s]Evaluating:  27%|██▋       | 9/33 [00:05<00:14,  1.71it/s]Evaluating:  30%|███       | 10/33 [00:05<00:13,  1.71it/s]Evaluating:  33%|███▎      | 11/33 [00:06<00:12,  1.73it/s]Evaluating:  36%|███▋      | 12/33 [00:06<00:12,  1.73it/s]Evaluating:  39%|███▉      | 13/33 [00:07<00:11,  1.74it/s]Evaluating:  42%|████▏     | 14/33 [00:08<00:10,  1.75it/s]Evaluating:  45%|████▌     | 15/33 [00:08<00:10,  1.71it/s]Evaluating:  48%|████▊     | 16/33 [00:09<00:09,  1.72it/s]Evaluating:  52%|█████▏    | 17/33 [00:09<00:09,  1.74it/s]Evaluating:  55%|█████▍    | 18/33 [00:10<00:08,  1.74it/s]Evaluating:  58%|█████▊    | 19/33 [00:10<00:07,  1.75it/s]Evaluating:  61%|██████    | 20/33 [00:11<00:07,  1.75it/s]Evaluating:  64%|██████▎   | 21/33 [00:12<00:06,  1.76it/s]Evaluating:  67%|██████▋   | 22/33 [00:12<00:06,  1.76it/s]Evaluating:  70%|██████▉   | 23/33 [00:13<00:05,  1.76it/s]Evaluating:  73%|███████▎  | 24/33 [00:13<00:05,  1.76it/s]Evaluating:  76%|███████▌  | 25/33 [00:14<00:04,  1.76it/s]Evaluating:  79%|███████▉  | 26/33 [00:14<00:03,  1.76it/s]Evaluating:  82%|████████▏ | 27/33 [00:15<00:03,  1.74it/s]Evaluating:  85%|████████▍ | 28/33 [00:16<00:02,  1.74it/s]Evaluating:  88%|████████▊ | 29/33 [00:16<00:02,  1.75it/s]Evaluating:  91%|█████████ | 30/33 [00:17<00:01,  1.71it/s]Evaluating:  94%|█████████▍| 31/33 [00:17<00:01,  1.72it/s]Evaluating:  97%|█████████▋| 32/33 [00:18<00:00,  1.73it/s]Evaluating: 100%|██████████| 33/33 [00:18<00:00,  2.25it/s]                                                           Fine-tune test accuracy: 0.9778, macro-F1: 0.9774
+Saved metrics: /Users/user/brain-mri-capstone/results/metrics.json
+Saved confusion matrix: /Users/user/brain-mri-capstone/results/confusion_matrix.png
